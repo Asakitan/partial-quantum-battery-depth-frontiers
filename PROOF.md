@@ -1,7 +1,7 @@
 # Exact variance-budget frontiers for partial charging at bounded entanglement depth
 
 **Byline:** Chain.Ren · Independent research  
-**Version:** [proof-v1.0.0](https://github.com/Asakitan/partial-quantum-battery-depth-frontiers/releases/tag/proof-v1.0.0) · 2026-11-27 (Australia/Sydney). OpenAI Codex contributed to the proof, writing and checks.
+**Version:** [proof-v1.0.1](https://github.com/Asakitan/partial-quantum-battery-depth-frontiers/releases/tag/proof-v1.0.1) · 2026-11-27 (Australia/Sydney). OpenAI Codex contributed to the proof, writing and checks.
 
 ## Model and two distinct targets
 
